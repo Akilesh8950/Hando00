@@ -1,0 +1,346 @@
+{
+  "entities": {
+    "Shop": {
+      "title": "Shop",
+      "description": "Shop workspace, owner profile, and counter settings owned by an authenticated user.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "ownerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "initials": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4
+        },
+        "shopName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 30
+        },
+        "address": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "landmark": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "hours": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "theme": {
+          "type": "string",
+          "enum": ["dark", "light"]
+        },
+        "screenLanguage": {
+          "type": "string",
+          "enum": ["en", "hi", "ta"]
+        },
+        "voiceLanguages": {
+          "type": "array",
+          "description": "Bounded list of selected voice languages (1-5 items)"
+        },
+        "spokenReadBack": {
+          "type": "boolean"
+        },
+        "updateReminders": {
+          "type": "boolean"
+        },
+        "seeded": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "ownerName",
+        "initials",
+        "shopName",
+        "phone",
+        "address",
+        "hours",
+        "theme",
+        "screenLanguage",
+        "voiceLanguages",
+        "spokenReadBack",
+        "updateReminders",
+        "seeded",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Customer": {
+      "title": "Customer",
+      "description": "Shop customer contact record under a shop workspace.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "initials": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 30
+        },
+        "maskedPhone": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 30
+        },
+        "area": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "landmark": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "note": {
+          "type": "string",
+          "maxLength": 300
+        },
+        "isNew": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "name",
+        "initials",
+        "phone",
+        "maskedPhone",
+        "area",
+        "isNew",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "CounterItem": {
+      "title": "CounterItem",
+      "description": "Counter repair/service item entry with tag number, status, and timeline.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "tagNumber": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 12
+        },
+        "tagCode": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 16
+        },
+        "product": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 140
+        },
+        "customerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "customerName": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120
+        },
+        "customerPhone": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 30
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "updateBy": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "dueToday": {
+          "type": "boolean"
+        },
+        "status": {
+          "type": "string",
+          "enum": ["received", "in_repair", "ready", "delivered", "on_hold", "pending_handover"]
+        },
+        "charge": {
+          "type": "number"
+        },
+        "declineReason": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "returnedLabel": {
+          "type": "string",
+          "maxLength": 80
+        },
+        "createdAtLabel": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 60
+        },
+        "timeline": {
+          "type": "array",
+          "description": "Bounded timeline array (1-20 steps)"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "tagNumber",
+        "tagCode",
+        "product",
+        "customerId",
+        "customerName",
+        "customerPhone",
+        "reason",
+        "updateBy",
+        "dueToday",
+        "status",
+        "createdAtLabel",
+        "timeline",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "StaffMember": {
+      "title": "StaffMember",
+      "description": "Counter staff member with delivery permission under a shop workspace.",
+      "type": "object",
+      "properties": {
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 100
+        },
+        "role": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "phone": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 30
+        },
+        "email": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 120
+        },
+        "canDeliver": {
+          "type": "boolean"
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": [
+        "ownerId",
+        "name",
+        "role",
+        "phone",
+        "canDeliver",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/shops/{shopId}": {
+      "schema": { "$ref": "#/entities/Shop" },
+      "description": "Shop workspace, profile, and settings strictly owned by shopId == auth.uid."
+    },
+    "/shops/{shopId}/customers/{customerId}": {
+      "schema": { "$ref": "#/entities/Customer" },
+      "description": "Customers belonging to the shop workspace."
+    },
+    "/shops/{shopId}/items/{itemId}": {
+      "schema": { "$ref": "#/entities/CounterItem" },
+      "description": "Counter service/repair items belonging to the shop workspace."
+    },
+    "/shops/{shopId}/staff/{staffId}": {
+      "schema": { "$ref": "#/entities/StaffMember" },
+      "description": "Counter staff members belonging to the shop workspace."
+    }
+  }
+}

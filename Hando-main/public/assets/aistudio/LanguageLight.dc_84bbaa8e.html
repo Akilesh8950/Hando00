@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hando language, light</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>body{margin:0}a{color:#111114;text-decoration:none}a:hover{color:#111114}a,button,.opt .chip,input[type=checkbox]{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.34,1.56,.64,1),filter .2s,background-color .2s}a:hover,button:hover,.opt:hover .chip{filter:brightness(.96)}a:active,button:active,.opt:active .chip{transform:scale(.93);filter:brightness(.9)}a:focus-visible,button:focus-visible,.opt input:focus-visible+.chip{outline:2px solid #d71921;outline-offset:2px}.opt input:checked+.chip{background:#d71921!important;color:#FFF}@keyframes ring{0%{box-shadow:0 0 0 0 rgba(215,25,33,.6)}100%{box-shadow:0 0 0 18px rgba(215,25,33,0)}}[aria-label="Add item by voice"],[aria-label="Speak an update"],[aria-label="Speak customer details"]{animation:ring 1.6s ease-out infinite}@media (prefers-reduced-motion:reduce){a,button,.opt .chip{transition:none}a:active,button:active,.opt:active .chip{transform:none}[aria-label]{animation:none!important}}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background-color:#f1f1ee;background-image:radial-gradient(#c9c9c3 1px,transparent 1.4px);background-size:14px 14px;color:#111114;font-family:'Space Grotesk',sans-serif;padding:28px 20px 22px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center"><div style="font-family:Doto,monospace;font-weight:900;font-size:28px">LANGUAGE</div><a href="SettingsLight.dc.html" style="height:44px;display:flex;align-items:center;font-size:14px">Back</a></div>
+<div style="font-size:13px;color:#55555c">Screen language (choose one)</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px"><label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="en" checked="" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">English</span></label>
+<label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="hi" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">हिन्दी</span></label>
+<label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="mr" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">मराठी</span></label>
+<label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="bn" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">বাংলা</span></label>
+<label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="ta" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">தமிழ்</span></label>
+<label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="te" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">తెలుగు</span></label>
+<label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="gu" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">ગુજરાતી</span></label>
+<label class="opt" style="position:relative;display:block"><input type="radio" name="screen-l" value="kn" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">ಕನ್ನಡ</span></label>
+</div>
+<div style="font-size:13px;color:#55555c">I speak in (choose any)</div>
+<div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px"><label class="opt" style="position:relative;display:block"><input type="checkbox" name="voice-l" value="hi" checked="" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">Hindi</span></label>
+<label class="opt" style="position:relative;display:block"><input type="checkbox" name="voice-l" value="en" checked="" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">English</span></label>
+<label class="opt" style="position:relative;display:block"><input type="checkbox" name="voice-l" value="mr" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">Marathi</span></label>
+<label class="opt" style="position:relative;display:block"><input type="checkbox" name="voice-l" value="ta" style="position:absolute;opacity:0;width:1px;height:1px"><span class="chip" style="display:flex;align-items:center;justify-content:center;height:50px;border-radius:25px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);font-size:16px;font-weight:700">Tamil</span></label>
+</div>
+<a href="SettingsLight.dc.html" style="margin-top:auto;height:64px;flex:none;border-radius:32px;background:#d71921;color:#FFF;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px">Save language</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hando counter list, light</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>body{margin:0}a{color:#111114;text-decoration:none}a:hover{color:#111114}a,button,.opt .chip,input[type=checkbox]{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.34,1.56,.64,1),filter .2s,background-color .2s}a:hover,button:hover,.opt:hover .chip{filter:brightness(.96)}a:active,button:active,.opt:active .chip{transform:scale(.93);filter:brightness(.9)}a:focus-visible,button:focus-visible,.opt input:focus-visible+.chip{outline:2px solid #d71921;outline-offset:2px}.opt input:checked+.chip{background:#d71921!important;color:#FFF}@keyframes ring{0%{box-shadow:0 0 0 0 rgba(215,25,33,.6)}100%{box-shadow:0 0 0 18px rgba(215,25,33,0)}}[aria-label="Add item by voice"],[aria-label="Speak an update"],[aria-label="Speak customer details"]{animation:ring 1.6s ease-out infinite}@media (prefers-reduced-motion:reduce){a,button,.opt .chip{transition:none}a:active,button:active,.opt:active .chip{transform:none}[aria-label]{animation:none!important}}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background-color:#f1f1ee;background-image:radial-gradient(#c9c9c3 1px,transparent 1.4px);background-size:14px 14px;color:#111114;font-family:'Space Grotesk',sans-serif;padding:28px 20px 0;display:flex;flex-direction:column;gap:14px">
+  <div style="display:flex;justify-content:space-between;align-items:center">
+    <img src="./assets/08b701fcf6f475e2a3600da5782c7f08.png" alt="Hando" style="width:170px;height:40px;align-self:flex-start">
+    <a href="SettingsLight.dc.html" aria-label="Settings" style="width:44px;height:44px;border-radius:22px;border:1px solid rgba(0,0,0,.14);background:rgba(255,255,255,.68);color:#111114;font:700 14px 'Space Grotesk';box-sizing:border-box;display:flex;align-items:center;justify-content:center">SK</a>
+  </div>
+  <div style="display:flex;gap:10px">
+    <div style="flex:1;border-radius:24px;padding:14px 16px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07)">
+      <div style="font-family:Doto,monospace;font-weight:900;font-size:44px;line-height:1">12</div>
+      <div style="font-size:13px;color:#55555c">items at counter</div>
+    </div>
+    <div style="flex:1;border-radius:24px;padding:14px 16px;color:#fff;background:#d71921">
+      <div style="font-family:Doto,monospace;font-weight:900;font-size:44px;line-height:1">03</div>
+      <div style="font-size:13px">due today</div>
+    </div>
+  </div>
+  <div style="display:flex;gap:10px">
+    <a href="HandoverLight.dc.html" style="flex:1;display:flex;align-items:center;gap:10px;height:64px;border-radius:32px;padding:0 14px;box-sizing:border-box;color:#111114;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07)"><span style="flex:none;width:38px;height:38px;border-radius:19px;background:#d71921;color:#fff;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 20h16"></path></svg></span><span style="line-height:1.15"><span style="display:block;font-size:15px;font-weight:700">Receive</span><span style="display:block;font-size:11px;color:#55555c">from customer</span></span></a>
+    <a href="DeliverLight.dc.html" style="flex:1;display:flex;align-items:center;gap:10px;height:64px;border-radius:32px;padding:0 14px;box-sizing:border-box;color:#111114;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07)"><span style="flex:none;width:38px;height:38px;border-radius:19px;background:#111114;color:#fff;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16V4m0 0L8 8m4-4l4 4M4 20h16"></path></svg></span><span style="line-height:1.15"><span style="display:block;font-size:15px;font-weight:700">Deliver</span><span style="display:block;font-size:11px;color:#55555c">back to customer</span></span></a>
+  </div>
+  <div style="display:flex;gap:8px;font-size:13px">
+    <button style="height:44px;padding:0 18px;border-radius:22px;border:0;background:#111114;color:#fff;font:700 13px 'Space Grotesk'">All</button>
+    <button style="height:44px;padding:0 16px;border-radius:22px;border:1px solid rgba(0,0,0,.14);background:#fff;color:#111114;font:500 13px 'Space Grotesk'">Due today</button>
+    <button style="height:44px;padding:0 16px;border-radius:22px;border:1px solid rgba(0,0,0,.14);background:#fff;color:#111114;font:500 13px 'Space Grotesk'">Ready</button>
+  </div>
+  <a href="LookupLight.dc.html" style="display:block;border-radius:24px;padding:16px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07)">
+    <div style="display:flex;justify-content:space-between;font-size:12px;color:#55555c"><span>#H-041</span><span style="color:#a80f17">● Due today, 6 PM</span></div>
+    <div style="font-size:18px;font-weight:700;margin-top:6px">Mixer grinder</div>
+    <div style="font-size:14px;color:#3f3f46">Ramesh Kumar · motor not starting</div>
+  </a>
+  <div style="border-radius:24px;padding:16px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07)">
+    <div style="display:flex;justify-content:space-between;font-size:12px;color:#55555c"><span>#H-040</span><span style="color:#111114">◉ Ready for pickup</span></div>
+    <div style="font-size:18px;font-weight:700;margin-top:6px">Redmi phone</div>
+    <div style="font-size:14px;color:#3f3f46">Farhan · screen replacement</div>
+  </div>
+  <div style="border-radius:24px;padding:16px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07)">
+    <div style="display:flex;justify-content:space-between;font-size:12px;color:#55555c"><span>#H-039</span><span>○ Tue, 1 Dec</span></div>
+    <div style="font-size:18px;font-weight:700;margin-top:6px">Inverter battery</div>
+    <div style="font-size:14px;color:#3f3f46">Lakshmi · warranty check</div>
+  </div>
+  <div style="position:absolute;left:20px;right:20px;bottom:22px;height:92px;border-radius:46px;background:rgba(255,255,255,.6);backdrop-filter:blur(22px) saturate(180%);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07),0 18px 40px rgba(0,0,0,.18);display:flex;align-items:center;justify-content:space-between;padding:0 14px">
+    <a href="LookupLight.dc.html" style="width:76px;height:56px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:500">Ask</a>
+    <a href="ListeningLight.dc.html" aria-label="Add item by voice" style="width:72px;height:72px;border-radius:36px;background:#d71921;display:flex;align-items:center;justify-content:center;box-shadow:inset 0 2px 0 rgba(255,255,255,.35)"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></a>
+    <a href="CustomersLight.dc.html" style="width:76px;height:56px;border:0;background:none;color:#111114;font:500 14px 'Space Grotesk';display:flex;align-items:center;justify-content:center">People</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

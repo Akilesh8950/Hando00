@@ -1,0 +1,6 @@
+{
+  "name": "Hando",
+  "description": "Voice-first counter item drop-off, tracking, and delivery app for Indian shops.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

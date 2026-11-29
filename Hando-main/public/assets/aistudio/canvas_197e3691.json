@@ -1,0 +1,360 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "1 \u00b7 Counter list",
+      "is_interactive": true
+    },
+    {
+      "file": "Listening.dc.html",
+      "x": 470,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "2 \u00b7 Speak the item",
+      "is_interactive": true
+    },
+    {
+      "file": "Confirm.dc.html",
+      "x": 940,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "3 \u00b7 Read-back and fix",
+      "is_interactive": true
+    },
+    {
+      "file": "Lookup.dc.html",
+      "x": 1410,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "4 \u00b7 Ask and update",
+      "is_interactive": true
+    },
+    {
+      "file": "MainLight.dc.html",
+      "x": 0,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "1 \u00b7 Counter list (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "ListeningLight.dc.html",
+      "x": 470,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "2 \u00b7 Speak the item (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "ConfirmLight.dc.html",
+      "x": 940,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "3 \u00b7 Read-back and fix (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "LookupLight.dc.html",
+      "x": 1410,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "4 \u00b7 Ask and update (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Customers.dc.html",
+      "x": 1880,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "5 \u00b7 Customers",
+      "is_interactive": true
+    },
+    {
+      "file": "CustomersLight.dc.html",
+      "x": 1880,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "5 \u00b7 Customers (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "NewCustomer.dc.html",
+      "x": 2350,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "6 \u00b7 New customer",
+      "is_interactive": true
+    },
+    {
+      "file": "NewCustomerLight.dc.html",
+      "x": 2350,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "6 \u00b7 New customer (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Profile.dc.html",
+      "x": 2820,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "7 \u00b7 Customer profile",
+      "is_interactive": true
+    },
+    {
+      "file": "ProfileLight.dc.html",
+      "x": 2820,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "7 \u00b7 Customer profile (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Settings.dc.html",
+      "x": 3290,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "8 \u00b7 Settings",
+      "is_interactive": true
+    },
+    {
+      "file": "SettingsLight.dc.html",
+      "x": 3290,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "8 \u00b7 Settings (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "EditProfile.dc.html",
+      "x": 3760,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "9 \u00b7 Edit profile",
+      "is_interactive": true
+    },
+    {
+      "file": "EditProfileLight.dc.html",
+      "x": 3760,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "9 \u00b7 Edit profile (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Login.dc.html",
+      "x": 4230,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "10 \u00b7 Login (app opens here)",
+      "is_interactive": true
+    },
+    {
+      "file": "LoginLight.dc.html",
+      "x": 4230,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "10 \u00b7 Login (app opens here) (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Terms.dc.html",
+      "x": 4700,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "11 \u00b7 Terms and conditions",
+      "is_interactive": true
+    },
+    {
+      "file": "TermsLight.dc.html",
+      "x": 4700,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "11 \u00b7 Terms and conditions (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "SignUp.dc.html",
+      "x": 5170,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "12 \u00b7 Sign up (first open)",
+      "is_interactive": true
+    },
+    {
+      "file": "SignUpLight.dc.html",
+      "x": 5170,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "12 \u00b7 Sign up (first open) (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Loading.dc.html",
+      "x": 5640,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "13 \u00b7 Loading",
+      "is_interactive": true
+    },
+    {
+      "file": "LoadingLight.dc.html",
+      "x": 5640,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "13 \u00b7 Loading (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Language.dc.html",
+      "x": 6110,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "14 \u00b7 Language",
+      "is_interactive": true
+    },
+    {
+      "file": "LanguageLight.dc.html",
+      "x": 6110,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "14 \u00b7 Language (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Handover.dc.html",
+      "x": 6580,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "15 \u00b7 Handover: accept or decline",
+      "is_interactive": true
+    },
+    {
+      "file": "HandoverLight.dc.html",
+      "x": 6580,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "15 \u00b7 Handover: accept or decline (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Accepted.dc.html",
+      "x": 7050,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "16 \u00b7 Handover accepted",
+      "is_interactive": true
+    },
+    {
+      "file": "AcceptedLight.dc.html",
+      "x": 7050,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "16 \u00b7 Handover accepted (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Declined.dc.html",
+      "x": 7520,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "17 \u00b7 Handover declined",
+      "is_interactive": true
+    },
+    {
+      "file": "DeclinedLight.dc.html",
+      "x": 7520,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "17 \u00b7 Handover declined (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Deliver.dc.html",
+      "x": 7990,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "18 \u00b7 Deliver item",
+      "is_interactive": true
+    },
+    {
+      "file": "DeliverLight.dc.html",
+      "x": 7990,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "18 \u00b7 Deliver item (light)",
+      "is_interactive": true
+    },
+    {
+      "file": "Delivered.dc.html",
+      "x": 8460,
+      "y": 0,
+      "w": 390,
+      "h": 844,
+      "title": "19 \u00b7 Delivered",
+      "is_interactive": true
+    },
+    {
+      "file": "DeliveredLight.dc.html",
+      "x": 8460,
+      "y": 964,
+      "w": 390,
+      "h": 844,
+      "title": "19 \u00b7 Delivered (light)",
+      "is_interactive": true
+    }
+  ],
+  "annotations": [
+    {
+      "id": "t",
+      "x": 0,
+      "y": -260,
+      "w": 240,
+      "maxW": 3680,
+      "text": "Hando: tap once, speak, done",
+      "kind": "title1"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}

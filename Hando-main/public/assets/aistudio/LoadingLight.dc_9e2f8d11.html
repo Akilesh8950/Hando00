@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hando loading, light</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>@keyframes blink{0%,100%{opacity:.2}40%{opacity:1}}.d{animation:blink 1s infinite}@media (prefers-reduced-motion:reduce){.d{animation:none}}body{margin:0}a{color:#111114;text-decoration:none}a:hover{color:#111114}a,button,.opt .chip,input[type=checkbox]{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.34,1.56,.64,1),filter .2s,background-color .2s}a:hover,button:hover,.opt:hover .chip{filter:brightness(.96)}a:active,button:active,.opt:active .chip{transform:scale(.93);filter:brightness(.9)}a:focus-visible,button:focus-visible,.opt input:focus-visible+.chip{outline:2px solid #d71921;outline-offset:2px}.opt input:checked+.chip{background:#d71921!important;color:#FFF}@keyframes ring{0%{box-shadow:0 0 0 0 rgba(215,25,33,.6)}100%{box-shadow:0 0 0 18px rgba(215,25,33,0)}}[aria-label="Add item by voice"],[aria-label="Speak an update"],[aria-label="Speak customer details"]{animation:ring 1.6s ease-out infinite}@media (prefers-reduced-motion:reduce){a,button,.opt .chip{transition:none}a:active,button:active,.opt:active .chip{transform:none}[aria-label]{animation:none!important}}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background-color:#f1f1ee;background-image:radial-gradient(#c9c9c3 1px,transparent 1.4px);background-size:14px 14px;color:#111114;font-family:'Space Grotesk',sans-serif;padding:28px 20px 22px;display:flex;flex-direction:column;gap:14px">
+
+<a href="MainLight.dc.html" aria-label="Loading. Tap to continue" style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px">
+<img src="./assets/976d5d1a66327d88502dca8968a74796.png" alt="Hando" style="width:149px;height:144px">
+<span aria-hidden="true" style="display:flex;gap:10px"><span class="d" style="width:12px;height:12px;border-radius:6px;background:#d71921;animation-delay:0.0s"></span><span class="d" style="width:12px;height:12px;border-radius:6px;background:#d71921;animation-delay:0.15s"></span><span class="d" style="width:12px;height:12px;border-radius:6px;background:#d71921;animation-delay:0.3s"></span><span class="d" style="width:12px;height:12px;border-radius:6px;background:#d71921;animation-delay:0.44999999999999996s"></span><span class="d" style="width:12px;height:12px;border-radius:6px;background:#d71921;animation-delay:0.6s"></span></span>
+<span role="status" style="font-family:Doto,monospace;font-weight:900;font-size:24px">LOADING</span>
+</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

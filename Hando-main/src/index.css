@@ -1,0 +1,158 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    font-family: 'Space Grotesk', sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+.font-doto {
+  font-family: 'Doto', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-space {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-terms {
+  font-family: 'Arimo', Arial, Helvetica, sans-serif;
+}
+
+.hando-dots-dark {
+  background-color: #08080a;
+  background-image: radial-gradient(#2c2c31 1px, transparent 1.4px);
+  background-size: 14px 14px;
+}
+
+.hando-dots-light {
+  background-color: #f1f1ee;
+  background-image: radial-gradient(#c9c9c3 1px, transparent 1.4px);
+  background-size: 14px 14px;
+}
+
+.hando-card-dark {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.3);
+}
+
+.hando-card-light {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(20px) saturate(190%);
+  -webkit-backdrop-filter: blur(20px) saturate(190%);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+.hando-dock-dark {
+  background: rgba(40, 40, 46, 0.62);
+  backdrop-filter: blur(22px) saturate(180%);
+  -webkit-backdrop-filter: blur(22px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.4), 0 18px 40px rgba(0, 0, 0, 0.6);
+}
+
+.hando-dock-light {
+  background: rgba(255, 255, 255, 0.82);
+  backdrop-filter: blur(24px) saturate(190%);
+  -webkit-backdrop-filter: blur(24px) saturate(190%);
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.95), 0 10px 30px rgba(0, 0, 0, 0.08), 0 20px 45px rgba(0, 0, 0, 0.15);
+}
+
+@keyframes hando-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(215, 25, 33, 0.6);
+  }
+  100% {
+    box-shadow: 0 0 0 18px rgba(215, 25, 33, 0);
+  }
+}
+
+.hando-pulse-ring {
+  animation: hando-ring 1.6s ease-out infinite;
+}
+
+@keyframes hando-blink {
+  0%, 100% {
+    opacity: 0.2;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+.hando-dot-blink {
+  animation: hando-blink 1s infinite;
+}
+
+@keyframes hando-pop {
+  0% {
+    transform: scale(0.4);
+    opacity: 0;
+  }
+  70% {
+    transform: scale(1.12);
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.hando-pop {
+  animation: hando-pop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+.hando-tap {
+  transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), filter 0.2s, background-color 0.2s;
+}
+
+.hando-tap:active {
+  transform: scale(0.95);
+}
+
+.hando-screen-viewport > * {
+  flex: 0 0 auto;
+  min-height: 100%;
+  overflow: visible;
+}
+
+.hando-screen-viewport .hando-screen-flow {
+  flex: 0 0 auto;
+  min-height: auto;
+  overflow: visible;
+}
+
+/* Clean custom scrollbar inside the simulated phone viewport */
+.hando-scroll::-webkit-scrollbar {
+  width: 4px;
+}
+.hando-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.hando-scroll::-webkit-scrollbar-thumb {
+  background: rgba(138, 138, 146, 0.35);
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hando-pulse-ring,
+  .hando-dot-blink,
+  .hando-pop {
+    animation: none !important;
+  }
+  .hando-tap {
+    transition: none !important;
+  }
+  .hando-tap:active {
+    transform: none !important;
+  }
+}

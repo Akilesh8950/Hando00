@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hando deliver item</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>body{margin:0}a{color:#fff;text-decoration:none}a:hover{color:#fff}a,button,.opt .chip,input[type=checkbox]{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.34,1.56,.64,1),filter .2s,background-color .2s}a:hover,button:hover,.opt:hover .chip{filter:brightness(1.15)}a:active,button:active,.opt:active .chip{transform:scale(.93);filter:brightness(1.35)}a:focus-visible,button:focus-visible,.opt input:focus-visible+.chip{outline:2px solid #d71921;outline-offset:2px}.opt input:checked+.chip{background:#d71921!important;color:#FFF}@keyframes ring{0%{box-shadow:0 0 0 0 rgba(215,25,33,.6)}100%{box-shadow:0 0 0 18px rgba(215,25,33,0)}}[aria-label="Add item by voice"],[aria-label="Speak an update"],[aria-label="Speak customer details"]{animation:ring 1.6s ease-out infinite}@media (prefers-reduced-motion:reduce){a,button,.opt .chip{transition:none}a:active,button:active,.opt:active .chip{transform:none}[aria-label]{animation:none!important}}
+.chk{position:absolute;width:1px;height:1px;opacity:0}
+.row{display:flex;align-items:center;gap:14px;border-radius:24px;padding:16px;cursor:pointer;min-height:44px}
+.box{flex:none;width:32px;height:32px;border-radius:10px;border:2px solid var(--bx);box-sizing:border-box;display:flex;align-items:center;justify-content:center;color:transparent;font-weight:700;font-size:18px;transition:background-color .2s,transform .25s cubic-bezier(.34,1.56,.64,1)}
+.chk:checked+.row .box{background:#d71921;border-color:#d71921;color:#fff;transform:scale(1.08)}
+.chk:focus-visible+.row{outline:2px solid #d71921;outline-offset:2px}
+.hint{font-size:12px;text-align:center}
+.chk:checked~.hint{display:none}
+.go{display:none!important}
+.chk:checked~.btns .go{display:flex!important}
+.chk:checked~.btns .off{display:none!important}
+.pick:checked+.card{border-color:#d71921!important;box-shadow:0 0 0 2px #d71921}
+.opt{position:relative}.opt input{position:absolute;opacity:0;width:1px;height:1px}
+@keyframes pop{0%{transform:scale(.4);opacity:0}70%{transform:scale(1.12)}100%{transform:scale(1);opacity:1}}
+.pop{animation:pop .6s cubic-bezier(.34,1.56,.64,1) both}
+@media (prefers-reduced-motion:reduce){.pop{animation:none}.box{transition:none}}
+</style>
+</helmet>
+<div style="--bx:rgba(255,255,255,.55);width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background-color:#08080a;background-image:radial-gradient(#2c2c31 1px,transparent 1.4px);background-size:14px 14px;color:#fff;font-family:'Space Grotesk',sans-serif;padding:28px 20px 22px;display:flex;flex-direction:column;gap:14px">
+  <div style="display:flex;align-items:center;gap:12px">
+    <a href="Main.dc.html" aria-label="Back" style="flex:none;width:44px;height:44px;border-radius:22px;box-sizing:border-box;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <div style="font-family:Doto,monospace;font-weight:900;font-size:28px">DELIVER</div>
+  </div>
+  <div style="font-size:13px;color:#b9b9c0;margin-top:-4px">Pick a ready item to hand back</div>
+  <input id="p1" class="pick" type="radio" name="item" style="position:absolute;opacity:0;width:1px;height:1px" aria-label="Redmi phone, Farhan · screen replacement" checked>
+  <label for="p1" class="card" style="display:block;cursor:pointer;border-radius:24px;padding:14px 16px;border:1px solid transparent;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)"><span style="display:flex;justify-content:space-between;font-size:12px;color:#b9b9c0"><span>#H-040</span><span>◉ Ready</span></span><span style="display:block;font-size:18px;font-weight:700;margin-top:4px">Redmi phone</span><span style="display:block;font-size:14px;color:#cfcfd5">Farhan · screen replacement</span></label>
+  <input id="p2" class="pick" type="radio" name="item" style="position:absolute;opacity:0;width:1px;height:1px" aria-label="Table fan, Sunita · motor rewinding">
+  <label for="p2" class="card" style="display:block;cursor:pointer;border-radius:24px;padding:14px 16px;border:1px solid transparent;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)"><span style="display:flex;justify-content:space-between;font-size:12px;color:#b9b9c0"><span>#H-038</span><span>◉ Ready</span></span><span style="display:block;font-size:18px;font-weight:700;margin-top:4px">Table fan</span><span style="display:block;font-size:14px;color:#cfcfd5">Sunita · motor rewinding</span></label>
+  <input id="p3" class="pick" type="radio" name="item" style="position:absolute;opacity:0;width:1px;height:1px" aria-label="Iron box, Joseph · thermostat">
+  <label for="p3" class="card" style="display:block;cursor:pointer;border-radius:24px;padding:14px 16px;border:1px solid transparent;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)"><span style="display:flex;justify-content:space-between;font-size:12px;color:#b9b9c0"><span>#H-036</span><span>◉ Ready</span></span><span style="display:block;font-size:18px;font-weight:700;margin-top:4px">Iron box</span><span style="display:block;font-size:14px;color:#cfcfd5">Joseph · thermostat</span></label>
+  <input id="h" class="chk" type="checkbox" aria-label="Customer has received the item">
+  <label for="h" class="row" style="background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);box-shadow:inset 0 1px 0 rgba(255,255,255,.3)"><span class="box" aria-hidden="true">✓</span><span><span style="display:block;font-size:16px;font-weight:700">Customer has received the item</span><span style="display:block;font-size:12px;color:#b9b9c0;margin-top:2px">Ask them to check it before leaving</span></span></label>
+  <div class="hint" style="color:#b9b9c0">Tick the box to enable the button below</div>
+  <div class="btns" style="margin-top:auto;display:flex;gap:10px">
+    <a href="Main.dc.html" style="flex:1;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:center;font-weight:500;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);color:#fff">Not now</a>
+    <button class="off" disabled style="flex:2;height:64px;border-radius:32px;border:0;font:700 17px 'Space Grotesk';background:rgba(255,255,255,.12);color:rgba(255,255,255,.4);cursor:not-allowed">Confirm delivery</button>
+    <a class="go" href="Delivered.dc.html" style="flex:2;height:64px;border-radius:32px;align-items:center;justify-content:center;font-weight:700;font-size:17px;background:#fff;color:#08080a">Confirm delivery ✓</a>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>

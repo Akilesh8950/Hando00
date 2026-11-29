@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Hando new customer, light</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700;900&amp;family=Space+Grotesk:wght@400;500;700&amp;display=swap">
+<style>body{margin:0}a{color:#111114;text-decoration:none}a:hover{color:#111114}a,button,.opt .chip,input[type=checkbox]{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .2s cubic-bezier(.34,1.56,.64,1),filter .2s,background-color .2s}a:hover,button:hover,.opt:hover .chip{filter:brightness(.96)}a:active,button:active,.opt:active .chip{transform:scale(.93);filter:brightness(.9)}a:focus-visible,button:focus-visible,.opt input:focus-visible+.chip{outline:2px solid #d71921;outline-offset:2px}.opt input:checked+.chip{background:#d71921!important;color:#FFF}@keyframes ring{0%{box-shadow:0 0 0 0 rgba(215,25,33,.6)}100%{box-shadow:0 0 0 18px rgba(215,25,33,0)}}[aria-label="Add item by voice"],[aria-label="Speak an update"],[aria-label="Speak customer details"]{animation:ring 1.6s ease-out infinite}@media (prefers-reduced-motion:reduce){a,button,.opt .chip{transition:none}a:active,button:active,.opt:active .chip{transform:none}[aria-label]{animation:none!important}}</style>
+</helmet>
+<div style="width:390px;height:844px;box-sizing:border-box;position:relative;overflow:hidden;background-color:#f1f1ee;background-image:radial-gradient(#c9c9c3 1px,transparent 1.4px);background-size:14px 14px;color:#111114;font-family:'Space Grotesk',sans-serif;padding:28px 20px 22px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:center"><div style="font-family:Doto,monospace;font-weight:900;font-size:28px">NEW CUSTOMER</div><a href="CustomersLight.dc.html" style="height:44px;display:flex;align-items:center;font-size:14px">Cancel</a></div>
+<div style="display:flex;align-items:center;gap:14px;border-radius:28px;padding:14px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07)"><button aria-label="Speak customer details" style="flex:none;width:60px;height:60px;border-radius:30px;border:0;background:#d71921;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0M12 18v3"></path></svg></button><div><div style="font-weight:700">Speak the details</div><div style="font-size:13px;color:#55555c">“Sunita Devi, bus stand ke paas”</div></div></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="n" style="font-size:13px;color:#55555c">Name</label><input id="n" value="Sunita Devi" placeholder="" style="height:52px;box-sizing:border-box;border-radius:18px;padding:0 18px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);color:#111114;font:500 16px 'Space Grotesk'"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="p" style="font-size:13px;color:#55555c">Mobile number</label><input id="p" value="" placeholder="10-digit number" style="height:52px;box-sizing:border-box;border-radius:18px;padding:0 18px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);color:#111114;font:500 16px 'Space Grotesk'"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="a" style="font-size:13px;color:#55555c">Area or landmark</label><input id="a" value="Near bus stand" placeholder="" style="height:52px;box-sizing:border-box;border-radius:18px;padding:0 18px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);color:#111114;font:500 16px 'Space Grotesk'"></div>
+<div style="display:flex;flex-direction:column;gap:6px"><label for="t" style="font-size:13px;color:#55555c">Note</label><input id="t" value="" placeholder="Optional" style="height:52px;box-sizing:border-box;border-radius:18px;padding:0 18px;background:rgba(255,255,255,.68);border:1px solid rgba(0,0,0,.14);box-shadow:inset 0 1px 0 #fff,0 8px 24px rgba(0,0,0,.07);color:#111114;font:500 16px 'Space Grotesk'"></div>
+<div style="font-size:13px;color:#55555c">Number is used only for item updates.</div>
+<a href="CustomersLight.dc.html" style="margin-top:auto;height:64px;border-radius:32px;background:#111114;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px">Save customer</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {}
+</script>
+</body>
+</html>
